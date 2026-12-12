@@ -64,7 +64,7 @@ document.documentElement.classList.add('js');
 (function () {
   var el = document.querySelector('.tools-spot .spot-now');
   if (!el) return;
-  var tools = ["Ahrefs","Semrush","Screaming Frog","Google Search Console","Google Analytics",
+  var tools = ["Ahrefs","Semrush","Screaming Frog","Google Search Console","Google Analytics","BigQuery","HubSpot","Webflow","Sanity",
                "Microsoft Clarity","Moz","Mangools","SEOquake","BuzzStream","Instantly","Apollo",
                "Hunter.io","LinkedIn Sales Navigator","HARO","Featured","Qwoted","Google Sheets"];
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
