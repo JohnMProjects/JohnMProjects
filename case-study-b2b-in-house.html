@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study: B2B Company In-House SEO | John Joshua Masajo</title>
+  <meta name="description" content="In-house SEO case study at a B2B company: a Webflow to Replit migration, a ranking-drop investigation, technical audits, analytics, keyword rules, content ops and AI search, with the numbers and what has not recovered yet." />
+  <meta property="og:title" content="Case Study: B2B Company In-House SEO | John Joshua Masajo" />
+  <meta property="og:type" content="article" />
+
+  <meta property="og:url" content="https://johnmprojects.github.io/JohnMProjects/case-study-b2b-in-house.html" />
+  <meta property="og:image" content="https://johnmprojects.github.io/JohnMProjects/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="John Masajo, SEO specialist. SEO you can verify." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://johnmprojects.github.io/JohnMProjects/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="canonical" href="https://johnmprojects.github.io/JohnMProjects/case-study-b2b-in-house.html" />
+</head>
+<body>
+
+  <header class="site-head">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="John Masajo, home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 64 64" role="img" aria-label="John Masajo monogram"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5F2EA" stroke-width="2.2"/><circle cx="32" cy="32" r="25" fill="none" stroke="#C9A874" stroke-width="1.4"/><text x="32" y="41.5" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-weight="600" font-size="25" fill="#F5F2EA">JM</text></svg>
+        <span class="brand-name">John Masajo</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav-links" id="primary-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Work</a>
+        <a href="case-studies.html" aria-current="page">Case studies</a>
+        <a href="blog.html">Writing</a>
+        <a class="nav-cta" href="contact.html">Start a project</a>
+      </nav>
+    </div>
+  </header>
+
+  <style>
+    .ih-toc{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-family:var(--ff-mono);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;margin:0 0 1rem}
+    .ih-toc a{color:var(--gold-deep)}
+    .tl{background:var(--paper-raise);border:1px solid var(--paper-line);border-radius:14px;padding:1.4rem 1.5rem;margin:1.75rem 0 1rem}
+    .tl .cap{font-family:var(--ff-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:1rem}
+    .tl-months,.tl-row{display:grid;grid-template-columns:minmax(120px,15em) minmax(0,1fr);gap:16px;align-items:center}
+    .tl-months .t{position:relative;height:20px;border-bottom:1px solid var(--paper-line)}
+    .tl-months .t span{position:absolute;font-family:var(--ff-mono);font-size:.7rem;color:var(--muted);transform:translateX(-50%)}
+    .tl-row{padding:5px 0;border-bottom:1px solid var(--paper-line)}
+    .tl-row a{font-size:.9rem;line-height:1.3;color:var(--ink)}
+    .tl-row a:hover{color:var(--gold-deep)}
+    .tl-row .t{position:relative;height:22px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/12 - 1px),var(--paper-line) calc(100%/12 - 1px) calc(100%/12))}
+    .mk{position:absolute;top:5px;height:12px;border-radius:6px;background:var(--forest);min-width:12px}
+    .mk.drop{background:#B23A2B}
+    .tl-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.82rem;color:var(--muted);margin-top:12px}
+    .tl-key i{display:inline-block;width:18px;height:10px;border-radius:5px;background:var(--forest);margin-right:6px;vertical-align:middle}
+    .tl-key i.r{background:#B23A2B}
+    .thar{display:grid;grid-template-columns:6em minmax(0,1fr);gap:0 18px;margin:1.25rem 0 0;max-width:80ch}
+    .thar dt{font-family:var(--ff-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep);padding:14px 0;border-top:1px solid var(--paper-line)}
+    .thar dd{margin:0;padding:12px 0;border-top:1px solid var(--paper-line)}
+    .thar dd p{margin:0 0 .6rem}.thar dd p:last-child{margin:0}
+    .thar ul{margin:0;padding-left:1.1em}.thar li{margin:0 0 .45rem}
+    .ih-fig{background:var(--paper-raise);border:1px solid var(--paper-line);border-radius:14px;padding:1.3rem 1.5rem;margin:1.5rem 0 .5rem;max-width:80ch}
+    .ih-fig .cap{font-family:var(--ff-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:.9rem}
+    .ih-fig .note{font-size:.85rem;color:var(--muted);margin:.9rem 0 0}
+    .bars .b{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:.86rem;margin:7px 0}
+    .bars .tr{height:14px;background:rgba(27,33,29,.07);border-radius:3px;overflow:hidden}
+    .bars .tr i{display:block;height:100%;background:var(--forest)}
+    .bars .tr i.r{background:#B23A2B}
+    .bars .v{font-family:var(--ff-mono);font-size:.82rem;white-space:nowrap;text-align:right}
+    .ih-table{width:100%;border-collapse:collapse;font-size:.9rem}
+    .ih-table th,.ih-table td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--paper-line)}
+    .ih-table th{font-weight:600}
+    .ih-table .n{text-align:right;font-family:var(--ff-mono);font-size:.84rem;white-space:nowrap}
+    .ih-scroll{overflow-x:auto}
+    .ih-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem}
+    .ih-tags span{font-family:var(--ff-mono);font-size:.7rem;letter-spacing:.04em;padding:3px 10px;border-radius:99px;border:1px solid var(--paper-line);color:var(--muted)}
+    .ih-case{scroll-margin-top:90px}
+    .ih-case .ctx{font-family:var(--ff-mono);font-size:.78rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin:0 0 .35rem}
+    @media(max-width:640px){.tl-months,.tl-row{grid-template-columns:minmax(0,1fr)}.tl-months>div:first-child{display:none}.tl-row{gap:4px}.tl-months .t span:nth-child(even){display:none}
+      .thar{grid-template-columns:minmax(0,1fr)}.thar dt{padding-bottom:0}.thar dd{border-top:0;padding-top:4px}
+      .bars .b{grid-template-columns:minmax(0,1fr) auto}.bars .b .tr{grid-column:1/-1;grid-row:2}}
+  </style>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow">Case Study &middot; In-house &middot; Technical, On-Page &amp; Off-Page</p>
+        <h1>B2B Company: a year of in-house SEO</h1>
+        <p class="cs-meta">Published December 2026 &middot; Engagement: June 2026 to now &middot; Data to 8 December 2026</p>
+        <p class="lead" style="margin-top:1.25rem;">
+          My current in-house role at a B2B company with two sites: the main site and a newer AI services site.
+          Off-page is my lead area, and I also handle technical SEO, the site migration, search analytics, and
+          the keyword and content systems the writers use. Each project below is set out the same way: the task,
+          the hurdle, what I did, and the result, including what hasn't recovered yet.
+        </p>
+
+        <div class="cs-tiles">
+          <div class="cs-tile">
+            <div class="lbl">Redirected pages</div>
+            <div class="val">48.5 &rarr; 25.4</div>
+            <div class="sub">avg position, old vs new URLs</div>
+          </div>
+          <div class="cs-tile">
+            <div class="lbl">Site Health</div>
+            <div class="val">76% &rarr; 92%</div>
+            <div class="sub">Semrush, before vs after launch</div>
+          </div>
+          <div class="cs-tile">
+            <div class="lbl">Authority Score</div>
+            <div class="val">27 held</div>
+            <div class="sub">through both 2026 site launches</div>
+          </div>
+          <div class="cs-tile">
+            <div class="lbl">Impressions</div>
+            <div class="val">+20.4%</div>
+            <div class="sub">main site, 2026 vs 2025 (clicks &minus;2.2%)</div>
+          </div>
+        </div>
+
+        <div class="tl" aria-labelledby="tlh">
+          <div class="cap" id="tlh">2026 on one line &middot; each project on its real dates</div>
+          <div class="tl-months"><div></div><div class="t" id="months"></div></div>
+          <div id="rows"></div>
+          <div class="tl-key"><span><i></i>My project</span><span><i class="r"></i>The ranking loss I later traced (before I joined)</span></div>
+        </div>
+
+        <nav class="ih-toc" aria-label="Projects on this page">
+          <a href="#migration">Migration</a><a href="#drop">Ranking drop</a><a href="#audit">Technical audit</a><a href="#analytics">Analytics</a><a href="#keywords">Keywords</a><a href="#content">Content ops</a><a href="#aeo">AI search</a><a href="#links">Links</a>
+        </nav>
+
+        <!-- ===================== MIGRATION ===================== -->
+        <div class="portfolio-section ih-case" id="migration">
+          <p class="ctx">Main site &middot; planned Jun to Sep, launched 1 Oct 2026</p>
+          <h2>Moving a 1,000-page site from Webflow to Replit without throwing away its rankings</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Take the redesigned site live on Replit while protecting the rankings and backlinks of the old Webflow site.</p></dd>
+            <dt>Hurdle</dt><dd><p>All 1,000+ pages still lived on Webflow, and only about 200 had been moved when the team wanted to launch. About two dozen old service category pages were also being folded into a smaller set of new service and industry pages, all on new URLs. Switching DNS too early would have turned every unmigrated URL into a 404, and the quick fix on the table, redirecting them all to the homepage, would have looked like mass soft 404s to Google.</p>
+              <p>The site was not starting from a strong position either: clicks were already below the same period a year earlier, and impressions started dropping in mid-September, before the launch.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Set the rule that redirects live wherever the DNS points, and kept DNS on Webflow until enough content had moved, using Webflow's own 301s for pages already on Replit.</li>
+              <li>Compared three cutover routes (reverse proxy, legacy subdomain, delayed cutover) and argued against redirecting unmigrated pages to the homepage.</li>
+              <li>Built the old-to-new URL mapping, with the pages that brought in clicks first. The dev team put the redirects in.</li>
+              <li>Wrote the brief for moving the blog into the headless CMS one for one: slugs, meta, canonicals, publish dates, alt text and images unchanged.</li>
+              <li>Kept Search Console's DNS verification through the switch, rebuilt the sitemap, and got the 404-on-refresh bug on blog routes fixed before launch.</li>
+              <li>After launch: weekly audits in Semrush and Screaming Frog, page speed checks, and indexing tracked in Search Console.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>The 11 redirected pages rank much higher: average position 48.5 to 25.4.</strong> Blog URLs and backlinks were preserved, and Authority Score held at 27 through both 2026 site launches. Site Health went from 76% to 92%, errors from 211 to 12, and broken internal links from 98 to 1.</p>
+              <p>What hasn't recovered: site-wide clicks were down 11.8% in the first 55 days (2,784 to 2,456), and impressions down 17.3%. The new pages show up for far fewer searches so far (27,011 impressions on the old URLs in Aug to Sep vs 4,997 on the new ones in Oct to Nov).</p></dd>
+          </dl>
+
+          <div class="ih-fig">
+            <div class="cap">Where the redirects have to live</div>
+            <div class="ih-scroll"><table class="ih-table">
+              <thead><tr><th>DNS points to</th><th>Who serves the 301s</th><th>Unmigrated pages</th></tr></thead>
+              <tbody>
+                <tr><td>Webflow</td><td>Webflow, out to Replit</td><td>Stay live</td></tr>
+                <tr><td>Replit</td><td>Replit app code</td><td>404 unless proxied or moved</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+
+          <div class="cs-chart" style="max-width:80ch;">
+            <div class="cap">Weekly clicks from Google Search &middot; June to November 2026</div>
+            <div style="position:relative; height:260px;">
+              <canvas id="chart-clicks" role="img" aria-label="Weekly Google Search clicks from June to mid-November 2026, mostly between 280 and 390 a week, with a high of 442 in early November and a low of 207 in mid-November.">Weekly clicks stayed mostly between 280 and 390.</canvas>
+            </div>
+          </div>
+
+          <div class="cs-body">
+            <p style="color:var(--muted); font-size:.95rem;">Still open: 14 old service category pages have no redirect and still show up in Google. Pages reported as not found grew from 126 to 742, and indexed pages fell from 1,027 to 696. In Core Web Vitals, good mobile URLs fell from 212 to 163, and 11 desktop URLs are now rated poor. The Site Health comparison isn't like-for-like either: the crawl covered 1,463 pages before launch and 350 after, because the new site is much smaller.</p>
+          </div>
+          <div class="ih-tags"><span>Site migration</span><span>301 mapping</span><span>DNS and Search Console</span><span>Webflow</span><span>Replit</span><span>Sanity</span></div>
+        </div>
+
+        <!-- ===================== RANKING DROP ===================== -->
+        <div class="portfolio-section ih-case" id="drop">
+          <p class="ctx">Main site blog &middot; investigation Dec 2026 &middot; Search Console and CMS data</p>
+          <h2>Tracing a two-step ranking loss to 15 templated listicles</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Explain why blog traffic, steady at about 100 to 125 clicks a day through January 2026, fell and never recovered. The drop happened before I joined.</p></dd>
+            <dt>Hurdle</dt><dd><p>Nobody had a clear explanation, and Search Console shows when traffic moved, not why Google moved it.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Matched Search Console's daily data against the CMS publish log, page by page.</li>
+              <li>Found 15 templated "Top 10" posts published between 13 Jan and 7 Feb, about one every two days. The first drop came on 23 Jan, nine days after the first batch; the second on 12 Feb, after the next two.</li>
+              <li>Checked the posts themselves: several city posts listed the same ten companies in the same order with only the city changed, and some carried leftover prompt text and wrong dates. That is the pattern Google's scaled content abuse policy describes.</li>
+              <li>Compared the blog with the homepage, which held its clicks and improved its position. That pointed to a quality judgement on the blog, not a technical fault.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>A documented likely cause for the year's biggest traffic loss</strong>, written up as evidence rather than proof and used in the company's 2026 marketing review. The "Top X" listicles lost 86% of their clicks, and the 15 new posts earned about 226 clicks in 11 months.</p></dd>
+          </dl>
+          <div class="ih-fig">
+            <div class="cap">Clicks before and after the drop (Nov to Jan vs Mar to May)</div>
+            <div class="bars" id="dropbars"></div>
+            <p class="note">Blog clicks went from about 100 a day to about 25.</p>
+          </div>
+          <div class="ih-tags"><span>Search Console</span><span>Traffic forensics</span><span>Spam policy</span><span>Content quality</span></div>
+        </div>
+
+        <!-- ===================== AUDIT ===================== -->
+        <div class="portfolio-section ih-case" id="audit">
+          <p class="ctx">AI services site &middot; May 2026 &middot; follow-up audit scripts Oct 2026</p>
+          <h2>A custom crawler that showed the template, not the pages, was holding the site back</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Audit the AI services site's homepage and solution pages and decide what to fix first.</p></dd>
+            <dt>Hurdle</dt><dd><p>Seven pages each had dozens of issues, with no clear way to rank them by impact.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Built an SEO crawler with an AI analysis layer that scored each page on technical, content, image and UX checks.</li>
+              <li>Spotted that every inner page scored between 40 and 46, so one shared template was setting a ceiling no single page could break.</li>
+              <li>Planned slug changes for two pages named after internal labels nobody searches for.</li>
+              <li>Wrote two re-runnable audit scripts for the new main site: one for titles, descriptions, canonicals and OG images; one for every 301, 302 and 404, redirect chains, and sitemap URLs that redirect.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>A prioritised plan led by one template fix</strong> (meta descriptions, OG tags, schema, breadcrumbs) that lifts every page at once, plus a unique element for each solution page so they aren't judged as thin. Site average at audit: 45.3 out of 100.</p></dd>
+          </dl>
+          <div class="ih-fig">
+            <div class="cap">Template gaps, 7 pages audited</div>
+            <div class="bars" id="auditbars"></div>
+          </div>
+          <div class="ih-tags"><span>Technical SEO</span><span>Schema</span><span>Core Web Vitals</span><span>Screaming Frog</span><span>Semrush</span></div>
+        </div>
+
+        <!-- ===================== ANALYTICS ===================== -->
+        <div class="portfolio-section ih-case" id="analytics">
+          <p class="ctx">Main site &middot; GA4, Search Console, BigQuery &middot; Dec 2026</p>
+          <h2>Year-end analytics that caught a tracking break nobody had noticed</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Report on the main site's 2026 search and lead performance against 2025.</p></dd>
+            <dt>Hurdle</dt><dd><p>Preview and dev hostnames were mixed into the data, and nobody had checked whether tracking survived the October migration.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Set up the Search Console bulk export to BigQuery.</li>
+              <li>Built the report from GA4 and Search Console, counting only the real production hostnames.</li>
+              <li>Compared form submits month by month and checked their countries of origin.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>Found that GA4 form submits fell from about 460 a month to 67 in October and 5 in November</strong>: the migration broke tracking, not demand. Found that about half of the year's 4,197 submits looked like bots. Showed that clicks were flat for the year while impressions grew by a fifth, so the gap to close is rankings, not visibility.</p></dd>
+          </dl>
+          <div class="ih-fig">
+            <div class="cap">Organic search, 1 Jan to 8 Dec, 2025 vs 2026</div>
+            <div class="ih-scroll"><table class="ih-table">
+              <thead><tr><th>Metric</th><th class="n">2025</th><th class="n">2026</th><th class="n">Change</th></tr></thead>
+              <tbody>
+                <tr><td>Clicks</td><td class="n">20,763</td><td class="n">20,314</td><td class="n">&minus;2.2%</td></tr>
+                <tr><td>Impressions</td><td class="n">4.25M</td><td class="n">5.12M</td><td class="n">+20.4%</td></tr>
+                <tr><td>CTR</td><td class="n">0.49%</td><td class="n">0.40%</td><td class="n">&minus;0.09 pts</td></tr>
+                <tr><td>Avg. position</td><td class="n">24.1</td><td class="n">28.8</td><td class="n">4.7 lower</td></tr>
+              </tbody>
+            </table></div>
+            <div class="cap" style="margin-top:1.4rem;">GA4 form submits a month</div>
+            <div class="bars" id="formbars"></div>
+            <p class="note">The year-on-year table covers the full year to date. The migration section above covers only the weeks around launch, so the two windows give different pictures.</p>
+          </div>
+          <div class="ih-tags"><span>GA4</span><span>Search Console</span><span>BigQuery</span><span>HubSpot</span><span>Reporting</span></div>
+        </div>
+
+        <!-- ===================== KEYWORDS ===================== -->
+        <div class="portfolio-section ih-case" id="keywords">
+          <p class="ctx">Both sites &middot; Aug to Nov 2026</p>
+          <h2>Turning keyword research into rules the writers' tools apply</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Give the writers a consistent way to choose keywords and titles.</p></dd>
+            <dt>Hurdle</dt><dd><p>Choices were made case by case, titles drifted between intents, and published intent frameworks disagree with each other.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Cross-checked four published frameworks and settled ten rules where they disagreed, such as treating every "vs" query as commercial and letting the live results page decide.</li>
+              <li>Researched the AI services site's terms and proposed moving its homepage title from a brand phrase nobody searches for to the term buyers actually use.</li>
+              <li>Set the checks every keyword passes before a pitch: verified US volume and difficulty, fit with the buyer profile, no existing company page already ranking, and a hub page to link to.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>The ten rules now drive the intent auto-detect in the team's title builder</strong>, which writers use for every blog title.</p></dd>
+          </dl>
+          <div class="ih-fig">
+            <div class="cap">Intent rules, as the title builder applies them</div>
+            <div class="ih-scroll"><table class="ih-table">
+              <thead><tr><th>Query shape</th><th>Intent</th></tr></thead>
+              <tbody>
+                <tr><td>"best", "top", "vs", "[brand] alternatives"</td><td>Commercial</td></tr>
+                <tr><td>price, cost, rates</td><td>Transactional</td></tr>
+                <tr><td>"near me", a city or country</td><td>Set by the rest of the phrase</td></tr>
+                <tr><td>Navigational only</td><td>Kept out of blogs</td></tr>
+                <tr><td>Mixed</td><td>One page, one dominant intent</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="ih-tags"><span>Keyword research</span><span>Search intent</span><span>Topic clusters</span><span>Title tags</span></div>
+        </div>
+
+        <!-- ===================== CONTENT ===================== -->
+        <div class="portfolio-section ih-case" id="content">
+          <p class="ctx">Content team of three writers &middot; Sep to Dec 2026</p>
+          <h2>A content system built for search after AI Overviews</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Plan a refresh of the existing blog and a repeatable way to produce new posts.</p></dd>
+            <dt>Hurdle</dt><dd><p>179 posts needed refreshing with three writers, while AI Overviews were taking clicks from informational searches.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Scoped the refresh both ways: writers drafting every post, or AI-assisted drafts with writers reviewing.</li>
+              <li>Wrote a six-lesson SEO module for the writers on clusters, intent, titles that win the click, answer-first structure, and measuring when clicks fall.</li>
+              <li>Designed a two-week block recipe: ten blogs per focus service line across funnel stages, each with a set package of short videos and static posts.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>Cut the refresh estimate from about 358 writer hours to roughly 60 to 90 hours of review.</strong> The training module and block recipe now shape the 2027 content plan.</p></dd>
+          </dl>
+          <div class="ih-fig">
+            <div class="cap">179-post refresh, by approach</div>
+            <div class="bars" id="refreshbars"></div>
+            <p class="note">Both figures are planning estimates. The review range assumes 20 to 30 minutes of editing a post.</p>
+          </div>
+          <div class="ih-tags"><span>Content strategy</span><span>Editorial calendar</span><span>Team training</span><span>Content refresh</span></div>
+        </div>
+
+        <!-- ===================== AEO ===================== -->
+        <div class="portfolio-section ih-case" id="aeo">
+          <p class="ctx">Main site &middot; Aug 2026 onward</p>
+          <h2>Getting the brand into the answers, not only the results</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Make the company visible where buyers ask questions: forums and AI assistants.</p></dd>
+            <dt>Hurdle</dt><dd><p>Finding good threads by hand was slow, and without a log the same thread could be answered twice.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Built a forum answer workflow that searches Quora, Reddit and Stack Exchange, scores questions, and drafts short answers with a disclosed mention of the company.</li>
+              <li>Made it rotate across four keyword clusters each run so none is starved, and log every answered thread to a shared sheet.</li>
+              <li>Added a prompt-panel check to the writer training: the same buyer questions in ChatGPT, Gemini and Google AI Mode, logging whether the brand appears and what gets cited.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>Each run now delivers 15 to 20 ranked, drafted answer targets</strong>, with no repeats across runs.</p></dd>
+          </dl>
+          <div class="ih-fig">
+            <div class="cap">One run of the workflow</div>
+            <div class="bars" id="aeobars"></div>
+          </div>
+          <div class="ih-tags"><span>AEO</span><span>GEO</span><span>Forum marketing</span><span>Automation</span></div>
+        </div>
+
+        <!-- ===================== LINKS ===================== -->
+        <div class="portfolio-section ih-case" id="links">
+          <p class="ctx">Main site &middot; Jun to Dec 2026</p>
+          <h2>Sequencing link building around two launches</h2>
+          <dl class="thar">
+            <dt>Task</dt><dd><p>Start link building for the main site.</p></dd>
+            <dt>Hurdle</dt><dd><p>Two new sites launched in about seven months, so URLs and redirects kept changing, much of the content was cannibalising itself, and the keyword targets were high difficulty.</p></dd>
+            <dt>Action</dt><dd><ul>
+              <li>Held outreach until URLs, redirects and targets were stable, so links wouldn't land on pages that later moved or merged.</li>
+              <li>Kept existing blog backlinks working through redirects.</li>
+              <li>Placed four HARO-style expert quotes for the company's spokespeople in August and September. Three link to the site; one is a brand mention only.</li>
+              <li>Flagged that pages needed consolidating, and targets re-scoping, before new links could move rankings.</li>
+            </ul></dd>
+            <dt>Results</dt><dd><p><strong>No further authority loss through both launches:</strong> Authority Score held at 27, after falling from 34 earlier in the year, before migration work began. Link building now starts from a stable base.</p></dd>
+          </dl>
+          <div class="ih-fig">
+            <div class="cap">Semrush Authority Score</div>
+            <div class="bars" id="asbars"></div>
+            <p class="note">The fall happened before migration work began. The score has held since.</p>
+          </div>
+          <div class="ih-tags"><span>Link building</span><span>Digital PR</span><span>Cannibalisation</span><span>Authority</span></div>
+        </div>
+
+        <div class="cs-body">
+          <h2>What I learned</h2>
+          <p>Map a migration by clicks, not by URL count: the pages that bring in clicks are the ones a migration can't
+             afford to lose. A better audit score doesn't mean traffic has recovered, and a drop in leads can be a
+             broken tag rather than lost demand, so check tracking before reading the trend. And in-house, the order
+             of work matters as much as the work: links pointed at pages that are about to move or merge are wasted.</p>
+
+          <p style="color:var(--muted); font-size:.9rem; margin-top:1.5rem;">
+             Company and site names hidden at the company's request. Search data is from Google Search Console
+             (migration: Web, 2 August to 30 September 2026 vs 1 October to 24 November 2026; year on year: 1 January
+             to 8 December, 2025 vs 2026). Site Health is from Semrush Site Audit with JavaScript rendering off, and
+             Authority Score from Semrush. Form submits are from GA4. Approximate figures are marked with "about" or a
+             range. I plan to update this case study in early 2027 with data from after the next site update.
+          </p>
+
+          <div class="cta-row" style="margin-top:2rem;">
+            <a class="btn btn--ghost" href="case-studies.html">Back to case studies <span class="arrow">&rarr;</span></a>
+            <a class="btn btn--primary" href="case-study-uk-travel.html">Next: UK Travel Brand <span class="arrow">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <svg width="40" height="40" viewBox="0 0 64 64" role="img" aria-label="John Masajo monogram"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5F2EA" stroke-width="2.2"/><circle cx="32" cy="32" r="25" fill="none" stroke="#C9A874" stroke-width="1.4"/><text x="32" y="41.5" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-weight="600" font-size="25" fill="#F5F2EA">JM</text></svg>
+          <div class="foot-brand-text">
+            <span class="foot-name">John Masajo</span>
+            <span class="foot-tagline">Building authority that holds up.</span>
+          </div>
+        </div>
+        <div class="foot-cols">
+          <div class="foot-col">
+            <h4>Site</h4>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Work</a>
+            <a href="case-studies.html">Case studies</a>
+            <a href="blog.html">Writing</a>
+          </div>
+          <div class="foot-col">
+            <h4>Connect</h4>
+            <a href="contact.html">Start a project</a>
+            <a href="https://www.linkedin.com/in/john-joshua-masajo-06416b27a/" rel="me">LinkedIn</a>
+            <a href="mailto:john.masajo.work@gmail.com">Email</a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-copy">
+        <span>&copy; 2026 John Joshua Masajo</span>
+        <span>SEO you can verify.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+  <script>
+  (function () {
+    if (typeof Chart === 'undefined') return;
+    var weeks = ["Jun 1","Jun 8","Jun 15","Jun 22","Jun 29","Jul 6","Jul 13","Jul 20","Jul 27","Aug 3","Aug 10","Aug 17","Aug 24","Aug 31","Sep 7","Sep 14","Sep 21","Sep 28","Oct 5","Oct 12","Oct 19","Oct 26","Nov 2","Nov 9","Nov 16"];
+    var clicks = [340,341,385,330,372,336,284,370,330,327,294,368,298,332,317,300,330,309,282,303,311,355,442,315,207];
+    var el = document.getElementById('chart-clicks');
+    if (!el) return;
+    new Chart(el, {
+      type: 'line',
+      data: { labels: weeks, datasets: [{ label: 'Clicks', data: clicks, borderColor: '#1E3A2F', backgroundColor: 'rgba(30,58,47,0.08)', borderWidth: 2.5, fill: true, tension: 0.25, pointRadius: 3, pointHoverRadius: 6, pointBackgroundColor: '#1E3A2F' }] },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: { legend: { display: false },
+          tooltip: { backgroundColor: '#1E3A2F', padding: 10, callbacks: { title: function (i) { return 'Week of ' + i[0].label + ', 2026'; }, label: function (i) { return i.formattedValue + ' clicks'; } } } },
+        scales: {
+          y: { beginAtZero: true, ticks: { stepSize: 100, color: '#8A8479', font: { size: 11 } }, grid: { color: '#DEDACE' } },
+          x: { grid: { display: false }, ticks: { color: '#8A8479', font: { size: 11 }, maxRotation: 0, autoSkip: true, maxTicksLimit: 9 } }
+        }
+      }
+    });
+  })();
+  </script>
+  <script>
+  (function () {
+    var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+    var y0=new Date(2026,0,1), span=new Date(2027,0,1)-y0;
+    var pct=function(d){var p=d.split('-').map(Number);return (new Date(2026,p[0]-1,p[1])-y0)/span*100;};
+    var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var mEl=document.getElementById('months');
+    if (mEl) mEl.innerHTML=M.map(function(m,i){return '<span style="left:'+((i+.5)/12*100)+'%">'+m+'</span>';}).join('');
+    var P=[
+     ['Templated listicles published, then two ranking drops','01-13','02-12','drop',1],
+     ['AI services site crawler audit','05-20','05-24','audit'],
+     ['AI services keyword research','08-05','08-05','keywords'],
+     ['Forum answer workflow','08-24','08-24','aeo'],
+     ['Webflow to Replit migration','09-15','10-12','migration'],
+     ['Search Console to BigQuery export','09-16','09-16','analytics'],
+     ['179-post refresh plan','09-22','09-22','content'],
+     ['Automated SEO and redirect audits','10-04','10-04','audit'],
+     ['Search intent rules in the title builder','11-05','11-05','keywords'],
+     ['SEO training module for writers','11-11','11-11','content'],
+     ['Ranking-drop investigation','12-08','12-08','drop'],
+     ['Year-end analytics report','12-08','12-08','analytics']
+    ];
+    var rEl=document.getElementById('rows');
+    if (rEl) rEl.innerHTML=P.map(function(p){var a=pct(p[1]),b=pct(p[2]);return '<div class="tl-row"><a href="#'+p[3]+'">'+esc(p[0])+'</a><div class="t"><span class="mk'+(p[4]?' drop':'')+'" style="left:'+a+'%;width:calc('+Math.max(b-a,0)+'% + 12px)"></span></div></div>';}).join('');
+    var bars=function(id,rows,max){var el=document.getElementById(id);if(!el)return;el.innerHTML=rows.map(function(r){return '<div class="b"><span>'+esc(r[0])+'</span><span class="tr"><i class="'+(r[2]||'')+'" style="width:'+(r[1]/max*100)+'%"></i></span><span class="v">'+esc(r[3]!=null?r[3]:r[1].toLocaleString())+'</span></div>';}).join('');};
+    bars('dropbars',[['Top 10 Accounting, before',2348],['Top 10 Accounting, after',636,'r'],['Content Marketing, before',342],['Content Marketing, after',58,'r'],['Top AI Companies, before',258],['Top AI Companies, after',17,'r']],2348);
+    bars('auditbars',[['No meta description',7,'r','7 of 7'],['No OG or Twitter tags',7,'r','7 of 7'],['No schema',7,'r','7 of 7'],['Inner pages under 450 words',5,'r','5 of 5'],['Breadcrumbs missing',5,'r','5 of 5']],7);
+    bars('formbars',[['Monthly average before',460,'','~460'],['October',67,'r'],['November',5,'r']],460);
+    bars('refreshbars',[['Writers draft every post',358,'','~358 hrs'],['AI draft, writers review',90,'','60–90 hrs']],358);
+    bars('aeobars',[['Searches across forums',16,'','10–16'],['Questions scored and ranked',20,'','15–20'],['Keyword clusters rotated',4,'','4']],20);
+    bars('asbars',[['Start of 2026',34],['Before migration',27,'r'],['After both launches',27]],34);
+  })();
+  </script>
+  <script src="nav.js"></script>
+</body>
+</html>
